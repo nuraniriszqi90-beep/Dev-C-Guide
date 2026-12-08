@@ -1,5 +1,5 @@
 {
-  "config_version": 1,
+  "config_version": 2,
   "ads_enabled": true,
   "test_mode": true,
   "banner": {
@@ -25,6 +25,10 @@
     "enabled": true,
     "ad_unit_id": "ca-app-pub-3940256099942544/9257395921",
     "cooldown_seconds": 300
+  },
+  "rewarded": {
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3940256099942544/5224354917"
   },
   "cache_duration_seconds": 300,
   "request_timeout_seconds": 5
