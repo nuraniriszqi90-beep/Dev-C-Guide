@@ -1,35 +1,55 @@
 {
-  "config_version": 2,
-  "ads_enabled": false,
+  "schema_version": 1,
+  "config_version": 3,
+  "ads_enabled": true,
   "test_mode": false,
+  "remote_config": {
+    "refresh_interval_seconds": 60,
+    "request_timeout_seconds": 5,
+    "cache_ttl_seconds": 3600,
+    "fallback_ads_enabled": false
+  },
   "banner": {
-    "enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/6300978111",
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3938232897971810/2893916637",
     "position": "top",
+    "size": "banner",
     "width": 320,
-    "height": 50
+    "height": 50,
+    "all_pages": true
   },
   "native": {
-    "enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/2247696110",
-    "interval": 8
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3938232897971810/1157474774",
+    "position": "inline",
+    "all_pages": true,
+    "max_per_page": 1
   },
   "interstitial": {
-    "enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/1033173712",
-    "delay_seconds": 60,
-    "cooldown_seconds": 180,
-    "show_at_natural_transition": true
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3938232897971810/9267753291",
+    "interaction_interval": 10,
+    "cooldown_seconds": 60,
+    "natural_transition_only": true
   },
   "app_open": {
-    "enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/9257395921",
-    "cooldown_seconds": 300
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3938232897971810/9602795217",
+    "show_on_cold_start": true,
+    "show_on_resume": true,
+    "min_launches": 3,
+    "min_background_seconds": 60,
+    "cooldown_seconds": 180
   },
   "rewarded": {
-    "enabled": false,
-    "ad_unit_id": "ca-app-pub-3940256099942544/5224354917"
-  },
-  "cache_duration_seconds": 300,
-  "request_timeout_seconds": 5
+    "enabled": true,
+    "ad_unit_id": "ca-app-pub-3938232897971810/7058512026",
+    "lock_features": true,
+    "lock_scope": "optional_content",
+    "persist_unlock": true,
+    "unlock_per_feature": true,
+    "unlock_when_disabled": true,
+    "unlock_when_unavailable": true,
+    "unlock_when_offline": true
+  }
 }
